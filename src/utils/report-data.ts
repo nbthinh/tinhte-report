@@ -1,91 +1,252 @@
 export const reportListId = [
+    
 
     
     {
-        postId: "67343062",
-        reportReason: "Vào bài Khắc tên kiếm chuyện, gây sự, kích động cãi nhau",
+        postId: "67343529",
+        reportReason: "Vào bài mình chửi bới, xúc phạm lung tung",
         posterName: "",
-        url: "https://tinhte.vn/thread/co-khi-la-gan-day-da-de-deo-may-cho-dep-chu-cung-khong-nhat-thiet-la-phai-biet-chup-hinh.4196699/"
+        url: "https://tinhte.vn/thread/thuong-minh-giao-dich-tai-may-atm-o-nguyen-van-bao-vietinbank.4196869/"
     },
     {
-        postId: "67342975",
-        reportReason: "Vào bài mình chửi bới vô cớ, bôi nhọ họ tên mình/người nhà mình nhiều lần",
+        postId: "67344950",
+        reportReason: "Chia sẻ nội dung comment của mình kích động cãi nhau, chửi bới",
         posterName: "",
-        url: "https://tinhte.vn/thread/may-nhan-tin-xua.4196592/"
+        url: "https://tinhte.vn/thread/chao-thang-12.4197277/"
+    },
+    
+    {
+        postId: "67344901",
+        reportReason: "Kích động cãi nhau bừa bãi, lung tung",
+        posterName: "",
+        url: "https://tinhte.vn/thread/thu-2-cuoi-cung-thang-11.4196933/"
     },
     {
-        postId: "67342807",
-        reportReason: "Chia sẻ hình ảnh bài viết của mình, hình ảnh của mình kích động cãi nhau, vi phạm quyền riêng tư hình ảnh của mình",
+        postId: "67344282",
+        reportReason: "Đăng hình nội dung cũ kích động chửi bới nhiều lần, không liên quan. Nó không chửi mình sao mình nói nó được",
         posterName: "",
-        url: "https://tinhte.vn/thread/bua-trua-day-nang-luong.4196593/"
+        url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
     },
     {
-        postId: "67342957",
-        reportReason: "Chia sẻ bài viết mình kích động cãi nhau, vu khống nợ nần, đòi nợ bừa bãi",
+        postId: "67344346",
+        reportReason: "Chửi bới, xúc phạm, bôi nhọ họ tên mình nhiều lần. Đóng vai nạn nhân, bêu rếu món nợ 1.840k kiểu vu khống",
         posterName: "",
-        url: "https://tinhte.vn/thread/bua-trua-day-nang-luong.4196593/"
+        url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
     },
+    {
+        postId: "67344227",
+        reportReason: "Vào bài mình bêu rếu nợ nần, kích động cãi nhau",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    },
+    
+   
+    {
+        postId: "67344287",
+        reportReason: "Kích động cãi nhau, lên tinhte toàn bắt nạt, quấy rối người khác",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    },
+    
+    
+    
+    {
+        postId: "67344082",
+        reportReason: "Vào bài người khác kích động cãi nhau, vô căn cứ, lại còn đổ thừa người khác",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    },
+    {
+        postId: "67343942",
+        reportReason: "Kích động cãi nhau, chửi bới, xúc phạm, bôi nhọ họ tên người khác rất nhiều lần",
+        posterName: "",
+        url: "https://tinhte.vn/thread/qua-sinh-nhat-cho-dua-chau.4196999/"
+    },
+    
+    {
+        postId: "67343630",
+        reportReason: "Chửi bới, xúc phạm, sỉ nhục, bôi nhọ họ tên người khác nhiều lần, cay nghiệt, tàn ác",
+        posterName: "",
+        url: "https://tinhte.vn/thread/9h-ma-no-vang.4196888/"
+    },
+
+
+
+
+    // ----------
+
+
+    // {
+    //     postId: "67344884",
+    //     reportReason: "Vào bài mình vu khống bừa bãi, kích động cãi nhau, chả ai đào lửa gì cả, mà giở giọng đó",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    // },
+    // {
+    //     postId: "67344902",
+    //     reportReason: "Vào bài mình spam, quấy rối, chia sẻ nội dung cũ kích động cãi nhau",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    // },
+    
+    // {
+    //     postId: "67344981",
+    //     reportReason: "Vào bài mình spam, quấy rối nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    // },
+
+    // {
+    //     postId: "67343690",
+    //     reportReason: "Vào bài mình chửi bới, kích động cãi nhau, xúc phạm chuyện nghề nghiệp người khác",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/cay-atm-thuong-nguoi-ta-su-dung-tinh-nang-nop-tien-nhieu-hon-la-rut-tien.4196736/"
+    // },
+    // {
+    //     postId: "67343701",
+    //     reportReason: "Vào bài mình chửi bới, xúc phạm chuyện nghề nghiệp người khác",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/cay-atm-thuong-nguoi-ta-su-dung-tinh-nang-nop-tien-nhieu-hon-la-rut-tien.4196736/"
+    // },
+    // {
+    //     postId: "67343713",
+    //     reportReason: "Vào bài mình chửi bới, làm thơ xúc phạm bừa bãi",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/cay-atm-thuong-nguoi-ta-su-dung-tinh-nang-nop-tien-nhieu-hon-la-rut-tien.4196736/"
+    // },
+
+
+    // {
+    //     postId: "67343536",
+    //     reportReason: "Vào bài mình chửi bới, xúc phạm, đòi nợ vô cớ, kích động cãi nhau. Mình nợ nần gì nó chứ mà nó chửi!",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/cay-atm-thuong-nguoi-ta-su-dung-tinh-nang-nop-tien-nhieu-hon-la-rut-tien.4196736/"
+    // },
+    // {
+    //     postId: "67343488",
+    //     reportReason: "Vào bài mình kích động chửi bới, vu khống nợ nần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/cay-atm-thuong-nguoi-ta-su-dung-tinh-nang-nop-tien-nhieu-hon-la-rut-tien.4196736/"
+    // },
+    
+    // {
+    //     postId: "67343537",
+    //     reportReason: "Vào bài mình chửi bới, xúc phạm, miệt thị vô cớ. Tự nhiên vào bài mình chửi mình gian này nọ",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/cay-atm-thuong-nguoi-ta-su-dung-tinh-nang-nop-tien-nhieu-hon-la-rut-tien.4196736/"
+    // },
+    // {
+    //     postId: "67343519",
+    //     reportReason: "Vào bài mình chửi bới, xúc phạm, đòi nợ vô cớ, kích động cãi nhau, spam nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/vietinbank-la-1-trong-nhung-ngan-hang-chat-luong-dich-vu-tot-nhat.4196870/"
+    // },
+    // {
+    //     postId: "67343554",
+    //     reportReason: "Vào bài mình chửi bới, xúc phạm, đòi nợ vô cớ, kích động cãi nhau, spam nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/vietinbank-la-1-trong-nhung-ngan-hang-chat-luong-dich-vu-tot-nhat.4196870/"
+    // },
+    // {
+    //     postId: "67343532",
+    //     reportReason: "Vào bài mình spam, kích động cãi nhau, đòi nợ vô cớ",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/vietinbank-la-1-trong-nhung-ngan-hang-chat-luong-dich-vu-tot-nhat.4196870/"
+    // },
+    // {
+    //     postId: "67343545",
+    //     reportReason: "Vào bài mình spam, giở giọng đạo đức kích động cãi nhau",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/vietinbank-la-1-trong-nhung-ngan-hang-chat-luong-dich-vu-tot-nhat.4196870/"
+    // },
+    
+    
+    
+    // {
+    //     postId: "67342975",
+    //     reportReason: "Vào bài mình chửi bới vô cớ, bôi nhọ họ tên mình/người nhà mình nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/may-nhan-tin-xua.4196592/"
+    // },
+    // {
+    //     postId: "67342807",
+    //     reportReason: "Chia sẻ hình ảnh bài viết của mình, hình ảnh của mình kích động cãi nhau, vi phạm quyền riêng tư hình ảnh của mình",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bua-trua-day-nang-luong.4196593/"
+    // },
+
+
+
+
+
+
+    // {
+    //     postId: "67342957",
+    //     reportReason: "Chia sẻ bài viết mình kích động cãi nhau, vu khống nợ nần, đòi nợ bừa bãi",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bua-trua-day-nang-luong.4196593/"
+    // },
     
 
    
-    {
-        postId: "67342125",
-        reportReason: "Chụp màn hình bài viết của mình kích động cãi nhau, cho thằng tô minh mai tiến vào bôi nhọ họ tên mình vô cớ",
-        posterName: "",
-        url: "https://tinhte.vn/thread/dai-gia-ne-anh-em-rut-tien-atm-luon-bi-vuot-han-muc-nen-dai-gia-rut-tai-quay-ko-gioi-han.4196321/"
-    },
-    {
-        postId: "67342183",
-        reportReason: "Chửi bới, xúc phạm, bôi nhọ họ tên mình/người nhà mình nhiều lần",
-        posterName: "",
-        url: "https://tinhte.vn/thread/dai-gia-ne-anh-em-rut-tien-atm-luon-bi-vuot-han-muc-nen-dai-gia-rut-tai-quay-ko-gioi-han.4196321/"
-    },
-    {
-        postId: "67342185",
-        reportReason: "Bôi nhọ họ tên mình/người nhà mình nhiều lần, cay nghiệt, muốn hại cho người khác mất hết danh dự. Hành vi cay nghiệt, tàn ác",
-        posterName: "",
-        url: "https://tinhte.vn/thread/dai-gia-ne-anh-em-rut-tien-atm-luon-bi-vuot-han-muc-nen-dai-gia-rut-tai-quay-ko-gioi-han.4196321/"
-    },
-    {
-        postId: "67342186",
-        reportReason: "Vào bài mình chửi bới, xúc phạm, bôi nhọ họ tên mình/người nhà mình nhiều lần, tàn ác",
-        posterName: "",
-        url: "https://tinhte.vn/thread/dai-gia-ne-anh-em-rut-tien-atm-luon-bi-vuot-han-muc-nen-dai-gia-rut-tai-quay-ko-gioi-han.4196321/"
-    },
+    // {
+    //     postId: "67342125",
+    //     reportReason: "Chụp màn hình bài viết của mình kích động cãi nhau, cho thằng tô minh mai tiến vào bôi nhọ họ tên mình vô cớ",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/dai-gia-ne-anh-em-rut-tien-atm-luon-bi-vuot-han-muc-nen-dai-gia-rut-tai-quay-ko-gioi-han.4196321/"
+    // },
+    // {
+    //     postId: "67342183",
+    //     reportReason: "Chửi bới, xúc phạm, bôi nhọ họ tên mình/người nhà mình nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/dai-gia-ne-anh-em-rut-tien-atm-luon-bi-vuot-han-muc-nen-dai-gia-rut-tai-quay-ko-gioi-han.4196321/"
+    // },
+    // {
+    //     postId: "67342185",
+    //     reportReason: "Bôi nhọ họ tên mình/người nhà mình nhiều lần, cay nghiệt, muốn hại cho người khác mất hết danh dự. Hành vi cay nghiệt, tàn ác",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/dai-gia-ne-anh-em-rut-tien-atm-luon-bi-vuot-han-muc-nen-dai-gia-rut-tai-quay-ko-gioi-han.4196321/"
+    // },
+    // {
+    //     postId: "67342186",
+    //     reportReason: "Vào bài mình chửi bới, xúc phạm, bôi nhọ họ tên mình/người nhà mình nhiều lần, tàn ác",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/dai-gia-ne-anh-em-rut-tien-atm-luon-bi-vuot-han-muc-nen-dai-gia-rut-tai-quay-ko-gioi-han.4196321/"
+    // },
     
     
     
-    {
-        postId: "67340900",
-        reportReason: "Vào bài người khác chửi bới, xúc phạm, trù ẻo lung tung, bôi nhọ họ tên mình/người nhà mình. Nếu cmt đàng hoàng đã không gọi họ tên người khác ra hoài như vậy",
-        posterName: "",
-        url: "https://tinhte.vn/thread/an-sang.4195686/"
-    },
+    // {
+    //     postId: "67340900",
+    //     reportReason: "Vào bài người khác chửi bới, xúc phạm, trù ẻo lung tung, bôi nhọ họ tên mình/người nhà mình. Nếu cmt đàng hoàng đã không gọi họ tên người khác ra hoài như vậy",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/an-sang.4195686/"
+    // },
     
 
 
-    {
-        postId: "67341484",
-        reportReason: "Đăng nội dung chứa cmt cũ của mình kích động chửi bới, cãi nhau một cách vô cớ",
-        posterName: "",
-        url: "https://tinhte.vn/thread/anh-copy-ko-biet-thuc-hu-the-nao.4195992/"
-    },
+    // {
+    //     postId: "67341484",
+    //     reportReason: "Đăng nội dung chứa cmt cũ của mình kích động chửi bới, cãi nhau một cách vô cớ",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/anh-copy-ko-biet-thuc-hu-the-nao.4195992/"
+    // },
     
     
     
-    {
-        postId: "67340790",
-        reportReason: "Bôi nhọ họ tên người khác nhiều lần. Kích động cãi nhau, chửi bới, xúc phạm, ăn vạ, vu khống người khác trên tinhte nhiều lần",
-        posterName: "",
-        url: "https://tinhte.vn/thread/dao-nay-nhieu-ae-di-xa-va-di-lau-qua.4195362/"
-    },
+    // {
+    //     postId: "67340790",
+    //     reportReason: "Bôi nhọ họ tên người khác nhiều lần. Kích động cãi nhau, chửi bới, xúc phạm, ăn vạ, vu khống người khác trên tinhte nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/dao-nay-nhieu-ae-di-xa-va-di-lau-qua.4195362/"
+    // },
     
-    {
-        postId: "67340785",
-        reportReason: "Chửi bới, xúc phạm, bôi nhọ họ tên người khác nhiều lần, đóng vai nạn nhân",
-        posterName: "",
-        url: "https://tinhte.vn/thread/troi-ham-lam-vai-lon.4195614/"
-    },
+    // {
+    //     postId: "67340785",
+    //     reportReason: "Chửi bới, xúc phạm, bôi nhọ họ tên người khác nhiều lần, đóng vai nạn nhân",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/troi-ham-lam-vai-lon.4195614/"
+    // },
    
     
     
@@ -1207,8 +1368,67 @@ export const reportListId = [
 
 
 
-
-
+    // {
+    //     postId: "67343749",
+    //     reportReason: "Bôi nhọ họ tên người khác nhiều lần, kích động hàng loạt cmt chửi bới, xúc phạm trong chủ đề đồng bọn nó viết",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/thu-2-cuoi-cung-thang-11.4196933/"
+    // },
+    // {
+    //     postId: "67344050",
+    //     reportReason: "Kích động cãi nhau, xuyên tạc, vu khống trắng trợn",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    // },
+    // {
+    //     postId: "67344144",
+    //     reportReason: "Hùa theo chửi bới, xúc phạm, vu khống trắng trợn",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    // },
+    // {
+    //     postId: "67344229",
+    //     reportReason: "Chửi bới, xúc phạm, đụng chạm họ tên mình một cách không liên quan để kích động cãi nhau. Xúc phạm người khác",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    // },
+    // {
+    //     postId: "67344876",
+    //     reportReason: "Vào bài mình spam, kích động cãi nhau, chia sẻ nội dung cũ quấy rối,làm phiền",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    // },
+    // {
+    //     postId: "67344903",
+    //     reportReason: "Vào bài mình spam, cay nghiệt, chia sẻ nội dung không liên quan, kích động chửi bới",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    // },
+    // {
+    //     postId: "67344976",
+    //     reportReason: "Vào bài mình spam, quấy rối nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    // },
+    // {
+    //     postId: "67344786",
+    //     reportReason: "Vào bài mình chửi bới, xúc phạm, bôi nhọ họ tên mình/người nhà mình nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    // },
+    // {
+    //     postId: "67344779",
+    //     reportReason: "Vào bài mình chửi bới, xúc phạm, bôi nhọ họ tên mình/người nhà mình nhiều lần. Xúc phạm vô cớ, bừa bãi",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    // },
+    // {
+    //     postId: "67344819",
+    //     reportReason: "Vào bài mình spam nhảm, quấy rối, kích động cãi nhau",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bi-ku_hiep-thuoc-cai-iphone-air-va-hai-cai-vi-sen-haha.4197006/"
+    // },
+    
     // {
     //     postId: "67341121",
     //     reportReason: "Vào bài mình chửi bới, xúc phạm, bôi nhọ họ tên mình/người nhà mình nhiều lần, kích động cãi nhau. Nếu đàng hoàng đã không gọi họ tên người khác ra nhiều lần",
@@ -1435,6 +1655,12 @@ export const reportListId = [
     
 
 
+    // {
+    //     postId: "67343062",
+    //     reportReason: "Vào bài Khắc tên kiếm chuyện, gây sự, kích động cãi nhau",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/co-khi-la-gan-day-da-de-deo-may-cho-dep-chu-cung-khong-nhat-thiet-la-phai-biet-chup-hinh.4196699/"
+    // },
     // {
     //     postId: "67341996",
     //     reportReason: "Tag mình vào kiếm chuyện, gây sự, quấy rối lung tung",

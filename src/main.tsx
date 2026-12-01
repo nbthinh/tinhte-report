@@ -10,7 +10,7 @@ import { RouterProvider } from 'react-router/dom'
 import HomeComponent from './components/home/HomeComponent.tsx';
 import DemoComponent from './components/DemoComponent/DemoComponent.tsx';
 
-const oauthToken = '444a5d4ebd40901e97f0ca3ab3633fefde563358';
+const oauthToken = 'ee583b52a23e6c7fc18e4f907d4e365ca8c3aae5';
 let i = 0;
 setInterval(async () => {
   let numOfRetry = 0;

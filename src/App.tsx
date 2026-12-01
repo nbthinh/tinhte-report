@@ -10,7 +10,7 @@ import TitleBarComponent from './components/TitleBarComponent/TitleBarComponent'
 
 
 function App() {
-  const oauthToken = 'c974473764d333d13ff90ba8e767f58e05426f21';
+  const oauthToken = 'dbfca829542619c089bc4bdd2e62dcade80cf93e';
 
 
   useEffect(() => {
