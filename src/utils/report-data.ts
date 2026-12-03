@@ -1,6 +1,8 @@
 export const reportListId = [
 
-
+    
+    
+    
     {
         postId: "67346962",
         reportReason: "Xuyên tạc, vu khống, bôi nhọ họ tên người khác nhiều lần, gán ghép món nợ 1.840k, kích động cãi nhau",
@@ -74,6 +76,18 @@ export const reportListId = [
         reportReason: "Dùng từ ngữ thiếu tinh tế, chửi bới, mạt sát",
         posterName: "",
         url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    },
+    {
+        postId: "67347537",
+        reportReason: "Tag mình vào quấy rối, kích động cãi nhau",
+        posterName: "",
+        url: "https://tinhte.vn/thread/lai-1-nhan-cach-khac-cua-thin-chang.4198110/"
+    },
+    {
+        postId: "67347653",
+        reportReason: "Vu khống, kích động cãi nhau",
+        posterName: "",
+        url: "https://tinhte.vn/thread/mi-tron-muoi-ot.4198096/"
     },
     
 

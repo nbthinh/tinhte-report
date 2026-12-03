@@ -11,7 +11,7 @@ import FooterComponent from './components/FooterComponent/FooterComponent';
 
 
 function App() {
-  const oauthToken = '10f9f1cd6d43088f160733d01bd5339dc2a907d5';
+  const oauthToken = '1eab431e3070a159cb4718b1cf3ff8c91a0dd3dc';
 
 
   useEffect(() => {
