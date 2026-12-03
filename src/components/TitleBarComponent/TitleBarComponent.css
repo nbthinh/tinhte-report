@@ -1,3 +1,7 @@
 /* .navbar-minwidth {
     min-width: 100vw;
 } */
+
+.navbar-background {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #db2777 100%);
+}

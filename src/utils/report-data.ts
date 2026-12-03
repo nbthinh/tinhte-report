@@ -1,89 +1,165 @@
 export const reportListId = [
+
+
+    {
+        postId: "67346962",
+        reportReason: "Xuyên tạc, vu khống, bôi nhọ họ tên người khác nhiều lần, gán ghép món nợ 1.840k, kích động cãi nhau",
+        posterName: "",
+        url: "https://tinhte.vn/thread/uong-ca-phe-xem-thin-dao-lua-phan-nan-vi-ngan-hang-ko-cho-xai-app.4197863/"
+    },
+    {
+        postId: "67347116",
+        reportReason: "Kích động cãi nhau, lôi sự việc không liên quan đến nó làm cái cớ bêu rếu, xúc phạm người khác",
+        posterName: "",
+        url: "https://tinhte.vn/thread/uong-ca-phe-xem-thin-dao-lua-phan-nan-vi-ngan-hang-ko-cho-xai-app.4197863/"
+    },
+    {
+        postId: "67347398",
+        reportReason: "Kích động cãi nhau, bêu rếu món nợ bừa bãi, lung tung trong khi món nợ 1.840k là nó muốn cưỡng đoạt tiền mình",
+        posterName: "",
+        url: "https://tinhte.vn/thread/uong-ca-phe-xem-thin-dao-lua-phan-nan-vi-ngan-hang-ko-cho-xai-app.4197863/"
+    },
+    {
+        postId: "67347404",
+        reportReason: "Chia sẻ nội dung bài viết cũ của mình nhiều lần, kích động cãi nhau",
+        posterName: "",
+        url: "https://tinhte.vn/thread/uong-ca-phe-xem-thin-dao-lua-phan-nan-vi-ngan-hang-ko-cho-xai-app.4197863/"
+    },
+    
+    {
+        postId: "67346903",
+        reportReason: "Vào bài mình kích động cãi nhau, chửi bới, xúc phạm lung tung",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    },
+    
+    {
+        postId: "67346832",
+        reportReason: "Vào bài mình chửi bới, xuyên tạc, xúc phạm, vu khống bóc phốt ngân hàng lung tung, cố tình xuyên tạc",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    },
+    {
+        postId: "67347238",
+        reportReason: "Vào bài mình chửi bới, xuyên tạc, kích động cãi nhau, buông lời cay nghiệt nhiều lần",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    },
+    {
+        postId: "67347385",
+        reportReason: "Vào bài mình spam, tag đồng bọn vào kích động cãi nhau",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    },
+    {
+        postId: "67347371",
+        reportReason: "Vào bài mình chửi bới, xúc phạm vô cớ, kích động cãi nhau",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    },
+    {
+        postId: "67347489",
+        reportReason: "Đăng nhiều nội dung kích động cãi nhau nhiều lần",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    },
+    {
+        postId: "67347564",
+        reportReason: "Chụp nội dung bài viết của mình đăng bài kích động cãi nhau",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    },
+    {
+        postId: "67347360",
+        reportReason: "Dùng từ ngữ thiếu tinh tế, chửi bới, mạt sát",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    },
     
 
     
-    {
-        postId: "67346546",
-        reportReason: "Vào bài mình spam, chửi bới, xúc phạm, kích động cãi nhau nhiều lần",
-        posterName: "",
-        url: "https://tinhte.vn/thread/bo-quan-ao-ma-minh-thich-thuong-neu-bi-loi-dem-ra-tiem-nho-sua.4197782/"
-    },
-    {
-        postId: "67346527",
-        reportReason: "Vào bài mình spam, sỉ nhục, xúc phạm người khác nhiều lần",
-        posterName: "",
-        url: "https://tinhte.vn/thread/bo-quan-ao-ma-minh-thich-thuong-neu-bi-loi-dem-ra-tiem-nho-sua.4197782/"
-    },
-    {
-        postId: "67346528",
-        reportReason: "Vào bài mình spam, tag mình vào chửi bới, sỉ nhục, xúc phạm người khác nhiều lần",
-        posterName: "",
-        url: "https://tinhte.vn/thread/bo-quan-ao-ma-minh-thich-thuong-neu-bi-loi-dem-ra-tiem-nho-sua.4197782/"
-    },
-    {
-        postId: "67346489",
-        reportReason: "Spam, chia sẻ nội dung cmt cũ của mình kích động chửi bới, cay nghiệt nhiều lần",
-        posterName: "",
-        url: "https://tinhte.vn/thread/bo-quan-ao-ma-minh-thich-thuong-neu-bi-loi-dem-ra-tiem-nho-sua.4197760/"
-    },
-    {
-        postId: "67341484",
-        reportReason: "Đăng nội dung chứa cmt cũ của mình kích động chửi bới, cãi nhau một cách vô cớ",
-        posterName: "",
-        url: "https://tinhte.vn/thread/anh-copy-ko-biet-thuc-hu-the-nao.4195992/"
-    },
-    {
-        postId: "67346516",
-        reportReason: "Chia sẻ nội dung cũ kích động cãi nhau nhiều lần",
-        posterName: "",
-        url: "https://tinhte.vn/thread/anh-copy-ko-biet-thuc-hu-the-nao.4195992/"
-    },
-    {
-        postId: "67346530",
-        reportReason: "Tag mình  vào bừa bãi, kích động chửi bới, cãi nhau",
-        posterName: "",
-        url: "https://tinhte.vn/thread/anh-copy-ko-biet-thuc-hu-the-nao.4195992/"
-    },
+    // {
+    //     postId: "67346546",
+    //     reportReason: "Vào bài mình spam, chửi bới, xúc phạm, kích động cãi nhau nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bo-quan-ao-ma-minh-thich-thuong-neu-bi-loi-dem-ra-tiem-nho-sua.4197782/"
+    // },
+    // {
+    //     postId: "67346527",
+    //     reportReason: "Vào bài mình spam, sỉ nhục, xúc phạm người khác nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bo-quan-ao-ma-minh-thich-thuong-neu-bi-loi-dem-ra-tiem-nho-sua.4197782/"
+    // },
+    // {
+    //     postId: "67346528",
+    //     reportReason: "Vào bài mình spam, tag mình vào chửi bới, sỉ nhục, xúc phạm người khác nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bo-quan-ao-ma-minh-thich-thuong-neu-bi-loi-dem-ra-tiem-nho-sua.4197782/"
+    // },
+    // {
+    //     postId: "67346489",
+    //     reportReason: "Spam, chia sẻ nội dung cmt cũ của mình kích động chửi bới, cay nghiệt nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bo-quan-ao-ma-minh-thich-thuong-neu-bi-loi-dem-ra-tiem-nho-sua.4197760/"
+    // },
+    // {
+    //     postId: "67341484",
+    //     reportReason: "Đăng nội dung chứa cmt cũ của mình kích động chửi bới, cãi nhau một cách vô cớ",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/anh-copy-ko-biet-thuc-hu-the-nao.4195992/"
+    // },
+    // {
+    //     postId: "67346516",
+    //     reportReason: "Chia sẻ nội dung cũ kích động cãi nhau nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/anh-copy-ko-biet-thuc-hu-the-nao.4195992/"
+    // },
+    // {
+    //     postId: "67346530",
+    //     reportReason: "Tag mình  vào bừa bãi, kích động chửi bới, cãi nhau",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/anh-copy-ko-biet-thuc-hu-the-nao.4195992/"
+    // },
     
 
 
 
-    {
-        postId: "67346504",
-        reportReason: "Vào bài mình spam, kích động chửi bới, cãi nhau nhiều lần",
-        posterName: "",
-        url: "https://tinhte.vn/thread/xua-di-bien-o-nha-tuong-tu-vay.4197738/"
-    },
-    {
-        postId: "67346434",
-        reportReason: "Vào bài mình chửi bới, buông lời cay nghiệt, vu khống bom hàng",
-        posterName: "",
-        url: "https://tinhte.vn/thread/xua-di-bien-o-nha-tuong-tu-vay.4197738/"
-    },
-    {
-        postId: "67346409",
-        reportReason: "Vào bài mình spam, kích động cãi nhau, chửi bới",
-        posterName: "",
-        url: "https://tinhte.vn/thread/xua-di-bien-o-nha-tuong-tu-vay.4197738/"
-    },
-    {
-        postId: "67346387",
-        reportReason: "Vào bài mình spam, tag đồng bọn vào kích động chửi bới",
-        posterName: "",
-        url: "https://tinhte.vn/thread/xua-di-bien-o-nha-tuong-tu-vay.4197738/"
-    },
-    {
-        postId: "67346396",
-        reportReason: "Vào bài mình spam, xúc phạm nghề nghiệp người khác",
-        posterName: "",
-        url: "https://tinhte.vn/thread/xua-di-bien-o-nha-tuong-tu-vay.4197738/"
-    },
-    {
-        postId: "67346436",
-        reportReason: "Vào bài mình spam, vu khống, miệt thị bừa bãi",
-        posterName: "",
-        url: "https://tinhte.vn/thread/xua-di-bien-o-nha-tuong-tu-vay.4197738/"
-    },
+    // {
+    //     postId: "67346504",
+    //     reportReason: "Vào bài mình spam, kích động chửi bới, cãi nhau nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/xua-di-bien-o-nha-tuong-tu-vay.4197738/"
+    // },
+    // {
+    //     postId: "67346434",
+    //     reportReason: "Vào bài mình chửi bới, buông lời cay nghiệt, vu khống bom hàng",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/xua-di-bien-o-nha-tuong-tu-vay.4197738/"
+    // },
+    // {
+    //     postId: "67346409",
+    //     reportReason: "Vào bài mình spam, kích động cãi nhau, chửi bới",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/xua-di-bien-o-nha-tuong-tu-vay.4197738/"
+    // },
+    // {
+    //     postId: "67346387",
+    //     reportReason: "Vào bài mình spam, tag đồng bọn vào kích động chửi bới",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/xua-di-bien-o-nha-tuong-tu-vay.4197738/"
+    // },
+    // {
+    //     postId: "67346396",
+    //     reportReason: "Vào bài mình spam, xúc phạm nghề nghiệp người khác",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/xua-di-bien-o-nha-tuong-tu-vay.4197738/"
+    // },
+    // {
+    //     postId: "67346436",
+    //     reportReason: "Vào bài mình spam, vu khống, miệt thị bừa bãi",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/xua-di-bien-o-nha-tuong-tu-vay.4197738/"
+    // },
     
 
 
@@ -1448,6 +1524,43 @@ export const reportListId = [
 
 
 
+
+    // {
+    //     postId: "67346940",
+    //     reportReason: "Vào bài mình spam, chửi bới, vu khống đào lửa các kiểu",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    // },
+    // {
+    //     postId: "67346943",
+    //     reportReason: "Vào bài mình spam, chửi bới, xúc phạm lung tung",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    // },
+    // {
+    //     postId: "67346988",
+    //     reportReason: "Chia sẻ nội dung cũ bài viết người khác để chửi bới, kích động cãi nhau",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/uong-ca-phe-xem-thin-dao-lua-phan-nan-vi-ngan-hang-ko-cho-xai-app.4197863/"
+    // },
+    // {
+    //     postId: "67346849",
+    //     reportReason: "Vào bài mình xuyên tạc, vu khống, kích động cãi nhau, khơi gợi món nợ 1.840k quấy rối, vu khống",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    // },
+    // {
+    //     postId: "67346851",
+    //     reportReason: "Vào bài mình chửi bới, xuyên tạc, xúc phạm, vu khống bom hàng bừa bãi",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    // },
+    // {
+    //     postId: "67346852",
+    //     reportReason: "Vào bài mình chửi bới, xuyên tạc, xúc phạm, kích động cãi nhau, vu khống  mình về vấn đề bé gái bán vé  số",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bidv-tu-dong-tk-ma-khong-khoa-luon-cai-tinh-nang-dang-nhap-cho-roi.4197831/"
+    // },
     // {
     //     postId: "67346463",
     //     reportReason: "Vào bài mình kích động chửi bới, vu khống bịnh này nọ",

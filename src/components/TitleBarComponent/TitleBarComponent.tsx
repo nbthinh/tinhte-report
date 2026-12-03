@@ -10,7 +10,7 @@ import { Container, NavDropdown, NavItem } from "react-bootstrap";
 function TitleBarComponent() {
     return (
         <>
-            <Navbar collapseOnSelect expand="lg" className="bg-body-tertiary navbar-minwidth">
+            <Navbar collapseOnSelect expand="lg" className="bg-body-tertiary navbar-minwidth navbar-background">
                 <Container>
                     <Navbar.Brand as={Link} to="/demo/">
                         Report Page
