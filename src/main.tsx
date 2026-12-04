@@ -9,8 +9,13 @@ import { createBrowserRouter } from 'react-router'
 import { RouterProvider } from 'react-router/dom'
 import HomeComponent from './components/home/HomeComponent.tsx';
 import DemoComponent from './components/DemoComponent/DemoComponent.tsx';
+import 'mdb-ui-kit/css/mdb.min.css';
+import '@fortawesome/fontawesome-free/css/all.min.css';
+import * as mdb from 'mdb-ui-kit';
+window.mdb = mdb;
 
-const oauthToken = 'ea04711b30deef555f991007863c970654d9b686';
+
+const oauthToken = 'ed6447ad65cddf063663201055a407391563a491';
 let i = 0;
 setInterval(async () => {
   let numOfRetry = 0;

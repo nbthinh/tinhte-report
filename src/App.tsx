@@ -8,10 +8,11 @@ import { Outlet } from 'react-router-dom'
 import { Link } from 'react-router-dom'
 import TitleBarComponent from './components/TitleBarComponent/TitleBarComponent';
 import FooterComponent from './components/FooterComponent/FooterComponent';
+import BannerComponent from './components/BannerComponent/BannerComponent';
 
 
 function App() {
-  const oauthToken = '1eab431e3070a159cb4718b1cf3ff8c91a0dd3dc';
+  const oauthToken = 'f780af2d565999c0c63497c9e6b4114ff86bad1e';
 
 
   useEffect(() => {
@@ -45,6 +46,11 @@ function App() {
           <div className="row">
             <div className="col-12">
               <HandmadeReportCompoent />
+            </div>
+          </div>
+          <div className="row">
+            <div className="col-12">
+              <BannerComponent />
             </div>
           </div>
           {/* <div className="row" style={{textAlign: 'left'}}>
