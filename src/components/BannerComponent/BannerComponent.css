@@ -1,0 +1,13 @@
+.bottom-switch-container {
+    display: flex;
+    gap: 5px;
+}
+
+.custom-bottom-switch {
+    padding: 0.35rem 0.35rem;
+    border-radius: 50px;
+}
+
+.bottom-switch-container .active {
+    background-color: #fff;
+}

@@ -9,7 +9,9 @@ import { createBrowserRouter } from 'react-router'
 import { RouterProvider } from 'react-router/dom'
 import HomeComponent from './components/home/HomeComponent.tsx';
 import DemoComponent from './components/DemoComponent/DemoComponent.tsx';
-import 'mdb-ui-kit/css/mdb.min.css';
+
+// Phục vụ cho banner, ko muốn dùng thì tắt cái này
+// import 'mdb-ui-kit/css/mdb.min.css';
 import '@fortawesome/fontawesome-free/css/all.min.css';
 import * as mdb from 'mdb-ui-kit';
 window.mdb = mdb;

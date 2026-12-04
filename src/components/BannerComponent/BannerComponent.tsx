@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import "./BannerComponent.css"
 import { Carousel, initMDB } from 'mdb-ui-kit';
-
+// import 'mdb-ui-kit/css/mdb.min.css';
 
 function BannerComponent() {
     useEffect(() => {
@@ -12,10 +12,12 @@ function BannerComponent() {
         <>
             <div id="carouselMaterialStyle" className="carousel slide carousel-fade" data-mdb-ride="carousel" data-mdb-carousel-init>
                 <div className="carousel-indicators">
-                    <button type="button" data-mdb-target="#carouselMaterialStyle" data-mdb-slide-to="0" className="active" aria-current="true"
-                        aria-label="Slide 1"></button>
-                    <button type="button" data-mdb-target="#carouselMaterialStyle" data-mdb-slide-to="1" aria-label="Slide 2"></button>
-                    <button type="button" data-mdb-target="#carouselMaterialStyle" data-mdb-slide-to="2" aria-label="Slide 3"></button>
+                    <div className="bottom-switch-container">
+                        <button type="button" data-mdb-target="#carouselMaterialStyle" data-mdb-slide-to="0" className="active custom-bottom-switch" aria-current="true"
+                            aria-label="Slide 1"></button>
+                        <button type="button" data-mdb-target="#carouselMaterialStyle" data-mdb-slide-to="1" className="custom-bottom-switch" aria-label="Slide 2"></button>
+                        <button type="button" data-mdb-target="#carouselMaterialStyle" data-mdb-slide-to="2" className="custom-bottom-switch" aria-label="Slide 3"></button>
+                    </div>
                 </div>
 
                 <div className="carousel-inner rounded-5 shadow-4-strong">
