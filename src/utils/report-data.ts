@@ -1,54 +1,96 @@
 export const reportListId = [
 
+
     
     {
-        postId: "67348245",
-        reportReason: "Vào bài mình quấy nhiễu. gây sự vô cớ, kích động cãi nhau",
+        postId: "67349008",
+        reportReason: "Bôi nhọ họ tên mình và gán ghép, vu khống bừa bãi, xúc phạm mình bom hàng",
         posterName: "",
-        url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+        url: "https://tinhte.vn/thread/cai-ban-nay-de-vao-viec-ghe.4198510/"
     },
     {
-        postId: "67348260",
-        reportReason: "Vào bài mình chụp mũ, xúc phạm lung tung",
+        postId: "67349036",
+        reportReason: "Chửi bới, kích động cãi nhau, xúc phạm tới gia đình người khác",
         posterName: "",
-        url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+        url: "https://tinhte.vn/thread/cai-ban-nay-de-vao-viec-ghe.4198510/"
     },
     {
-        postId: "67348270",
-        reportReason: "Vào bài mình chụp mũ, vu khống, xúc phạm bừa bãi, lung tung",
+        postId: "67348986",
+        reportReason: "Lấy hình mình chế bừa bãi rồi đăng bài chửi bới, kích động chửi bới",
         posterName: "",
-        url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+        url: "https://tinhte.vn/thread/cai-ban-nay-de-vao-viec-ghe.4198510/"
     },
     {
-        postId: "67348262",
-        reportReason: "Vào bài mình chửi bới, mạt sát bừa bãi. Mình không chọc ghẹo gì nó cũng vào bài mình chửi dốt này dốt nọ",
+        postId: "67349046",
+        reportReason: "Vào bài mình đăng hình ảnh không liên quan kích động chửi bới, cãi nhau",
         posterName: "",
-        url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+        url: "https://tinhte.vn/thread/bia-hoi-ha-noi-binh-nay-75k.4198501/"
     },
+    
+    
     {
-        postId: "67348449",
-        reportReason: "Vào bài mình quấy rối, vu khống, kích động cãi nhau",
+        postId: "67348939",
+        reportReason: "Vào bài mình quấy rối, chửi bới lung tung, bôi nhọ họ tên mình nhiều lần",
         posterName: "",
-        url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+        url: "https://tinhte.vn/thread/10-12-ket-thuc-ttbc.4198481/"
     },
+    
     {
-        postId: "67348322",
-        reportReason: "Vào bài mình chửi bới lung tung, gây sự, kích động cãi nhau",
+        postId: "67348902",
+        reportReason: "Vào bài mình chửi bới, xúc phạm mình bom hàng các kiểu",
         posterName: "",
-        url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+        url: "https://tinhte.vn/thread/10-12-ket-thuc-ttbc.4198481/"
     },
-    {
-        postId: "67348624",
-        reportReason: "Vào bài mình chửi bới, gây sự, kích động cãi nhau",
-        posterName: "",
-        url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
-    },
-    {
-        postId: "67348277",
-        reportReason: "Vào bài mình quấy rối, chửi bới một cách tự phát. Mình nói chuyện hết sức bình thường cũng chửi",
-        posterName: "",
-        url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
-    },
+
+    
+    // {
+    //     postId: "67348245",
+    //     reportReason: "Vào bài mình quấy nhiễu. gây sự vô cớ, kích động cãi nhau",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+    // },
+    // {
+    //     postId: "67348260",
+    //     reportReason: "Vào bài mình chụp mũ, xúc phạm lung tung",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+    // },
+    // {
+    //     postId: "67348270",
+    //     reportReason: "Vào bài mình chụp mũ, vu khống, xúc phạm bừa bãi, lung tung",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+    // },
+    // {
+    //     postId: "67348262",
+    //     reportReason: "Vào bài mình chửi bới, mạt sát bừa bãi. Mình không chọc ghẹo gì nó cũng vào bài mình chửi dốt này dốt nọ",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+    // },
+    // {
+    //     postId: "67348449",
+    //     reportReason: "Vào bài mình quấy rối, vu khống, kích động cãi nhau",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+    // },
+    // {
+    //     postId: "67348322",
+    //     reportReason: "Vào bài mình chửi bới lung tung, gây sự, kích động cãi nhau",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+    // },
+    // {
+    //     postId: "67348624",
+    //     reportReason: "Vào bài mình chửi bới, gây sự, kích động cãi nhau",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+    // },
+    // {
+    //     postId: "67348277",
+    //     reportReason: "Vào bài mình quấy rối, chửi bới một cách tự phát. Mình nói chuyện hết sức bình thường cũng chửi",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/khong-uong-ca-phe-thi-uong-tra.4198285/"
+    // },
     
     
     
@@ -1113,6 +1155,12 @@ export const reportListId = [
 
 
 
+    // {
+    //     postId: "67348938",
+    //     reportReason: "Vào bài mình chửi bới, kích động cãi nhau, bôi nhọ họ tên mình nhiều lần",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/10-12-ket-thuc-ttbc.4198481/"
+    // },
     // {
     //     postId: "67318434",
     //     reportReason: "Bôi nhọ họ tên mình/người nhà mình nhiều lần, kích động cãi nhau, chửi bới trên tinhte",
