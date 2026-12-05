@@ -12,7 +12,7 @@ import BannerComponent from './components/BannerComponent/BannerComponent';
 
 
 function App() {
-  const oauthToken = 'f780af2d565999c0c63497c9e6b4114ff86bad1e';
+  const oauthToken = 'd6a128f9e839ca9bd6076ae094e5418605ddb1a6';
 
 
   useEffect(() => {

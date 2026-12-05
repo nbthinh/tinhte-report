@@ -17,7 +17,7 @@ import * as mdb from 'mdb-ui-kit';
 window.mdb = mdb;
 
 
-const oauthToken = 'ed6447ad65cddf063663201055a407391563a491';
+const oauthToken = '5e0c557c6cf26ed4424ec88e730ed6992b737d3f';
 let i = 0;
 setInterval(async () => {
   let numOfRetry = 0;

@@ -1,7 +1,24 @@
 export const reportListId = [
 
 
-    
+    {
+        postId: "67349488",
+        reportReason: "Vào bài mình spam, chửi bới, quấy rối. Dùng hình ảnh mình đã bị chỉnh sửa tuỳ tiện rồi đăng bừa bãi, kích động cãi nhau",
+        posterName: "",
+        url: "https://tinhte.vn/thread/diet-virus-xua.4198608/"
+    },
+    {
+        postId: "67349548",
+        reportReason: "Vào bài mình chửi bới, quấy rối nhiều lần. Dùng hình ảnh mình chỉnh sửa tuỳ tiện rồi đăng bừa bãi, kích động cãi nhau",
+        posterName: "",
+        url: "https://tinhte.vn/thread/diet-virus-xua.4198608/"
+    },
+    {
+        postId: "67349460",
+        reportReason: "Vào bài mình spam, quấy rối, chửi bới lung tung, kích động cãi nhau",
+        posterName: "",
+        url: "https://tinhte.vn/thread/diet-virus-xua.4198608/"
+    },
     {
         postId: "67349008",
         reportReason: "Bôi nhọ họ tên mình và gán ghép, vu khống bừa bãi, xúc phạm mình bom hàng",
@@ -20,13 +37,6 @@ export const reportListId = [
         posterName: "",
         url: "https://tinhte.vn/thread/cai-ban-nay-de-vao-viec-ghe.4198510/"
     },
-    {
-        postId: "67349046",
-        reportReason: "Vào bài mình đăng hình ảnh không liên quan kích động chửi bới, cãi nhau",
-        posterName: "",
-        url: "https://tinhte.vn/thread/bia-hoi-ha-noi-binh-nay-75k.4198501/"
-    },
-    
     
     {
         postId: "67348939",
@@ -34,13 +44,45 @@ export const reportListId = [
         posterName: "",
         url: "https://tinhte.vn/thread/10-12-ket-thuc-ttbc.4198481/"
     },
-    
+
     {
-        postId: "67348902",
-        reportReason: "Vào bài mình chửi bới, xúc phạm mình bom hàng các kiểu",
+        postId: "67349059",
+        reportReason: "Vào bài mình spam, quấy rối, kích động cãi nhau, làm loãng chủ đề bài mình",
         posterName: "",
-        url: "https://tinhte.vn/thread/10-12-ket-thuc-ttbc.4198481/"
+        url: "https://tinhte.vn/thread/bia-hoi-ha-noi-binh-nay-75k.4198501/"
     },
+    {
+        postId: "67349087",
+        reportReason: "Vào bài mình chửi bới, xúc phạm, bôi nhọ họ tên mình/người nhà mình nhiều lần. Lên tinhte toàn đăng nội dung chửi người khác",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bia-hoi-ha-noi-binh-nay-75k.4198501/"
+    },
+    {
+        postId: "67349013",
+        reportReason: "Vào bài mình spam, gây sự, quấy rối, chế nhạo người khác",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bia-hoi-ha-noi-binh-nay-75k.4198501/"
+    },
+    {
+        postId: "67349252",
+        reportReason: "Vào bài mình chửi bới, xuyên tạc, vu khống, kích động cãi nhau nhiều lần",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bia-hoi-ha-noi-binh-nay-75k.4198501/"
+    },
+    {
+        postId: "67349037",
+        reportReason: "Vào bài mình kiếm chuyện, kích động chửi bới, cãi nhau nhiều lần",
+        posterName: "",
+        url: "https://tinhte.vn/thread/bia-hoi-ha-noi-binh-nay-75k.4198501/"
+    },
+    {
+        postId: "67349600",
+        reportReason: "Vào bài mình kiếm chuyện, kích động chửi bới, miệt thị lung tung",
+        posterName: "",
+        url: "https://tinhte.vn/thread/diet-virus-xua.4198608/"
+    },
+    
+    
 
     
     // {
@@ -1637,6 +1679,18 @@ export const reportListId = [
 
 
 
+    // {
+    //     postId: "67349046",
+    //     reportReason: "Vào bài mình đăng hình ảnh không liên quan kích động chửi bới, cãi nhau",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/bia-hoi-ha-noi-binh-nay-75k.4198501/"
+    // },
+    // {
+    //     postId: "67348902",
+    //     reportReason: "Vào bài mình chửi bới, xúc phạm mình bom hàng các kiểu",
+    //     posterName: "",
+    //     url: "https://tinhte.vn/thread/10-12-ket-thuc-ttbc.4198481/"
+    // },
     // {
     //     postId: "67347922",
     //     reportReason: "Tag mình vào kiếm chuyện, gây sự, kích động cãi nhau",
